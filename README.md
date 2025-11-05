@@ -103,6 +103,6 @@ A: Yes! 30-day free trial with your actual store.
 ---
 
 **Ready to understand your customers better?**  
-📧 Contact: business@example.com | 📱 Demo: [Book here](https://demo.link)
+📧 Contact: sameerm1421999@gmail.com | 📱 Demo: [Book here](https://demo.link)
 
 *"In 2 weeks, we learned more about our customers than in 5 years of guessing." - Store Owner, NYC*
